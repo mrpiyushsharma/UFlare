@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - UFlare Electronics LLP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="top-header">
+  <div class="container d-flex justify-content-between align-items-center">
+    <img src="images/logo.png" class="logo" alt="UFlare Electronics LLP">
+
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <i class="bi bi-search"></i>
+    </div>
+  </div>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top main-nav">
+  <div class="container">
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="products.html">Products</a>
+        </li>
+
+        
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container content-container" style="padding:40px 0">
+  <h1>Contact Us</h1>
+
+  <div class="row">
+    <div class="col-md-6">
+      <h4>Get in touch</h4>
+      <p class="contact-info">
+        <strong>UFlare Electronics LLP</strong><br>
+        1st Floor, C-WZ-572,Pushpanjali Apartments,<br>
+        Naraina Vihar, New Delhi-110028, India<br>
+        Phone: +91 92663 70277<br>
+        Email: sales@uflare.in
+      </p>
+
+      <h5>Business hours</h5>
+      <p>Mon - Fri: 9:30 AM - 6:00 PM</p>
+    </div>
+
+    <div class="col-md-6">
+      <h4>Send us a message</h4>
+      <form id="contactForm" class="contact-form">
+        <div class="mb-3">
+          <input name="name" type="text" class="form-control" placeholder="Your name" required>
+        </div>
+        <div class="mb-3">
+          <input name="email" type="email" class="form-control" placeholder="Your email" required>
+        </div>
+        <div class="mb-3">
+          <input name="subject" type="text" class="form-control" placeholder="Subject">
+        </div>
+        <div class="mb-3">
+          <textarea name="message" class="form-control" rows="5" placeholder="Message"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-md-4">
+        <img src="images/logo.png" class="logo" alt="UFlare">
+        <p>Advanced wire harness protection and cable management solutions.</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Contact</h6>
+        <p>Phone: +91 92663 70277<br>Email: sales@uflare.in</p>
+      </div>
+      <div class="col-md-4">
+        <h6>Quick Links</h6>
+        <a href="about.html">About</a><br>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="text-center mt-3">&copy; 2025 UFlare Electronics LLP</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- EmailJS loader + submission handler: loads a compatible CDN if needed and initializes after load -->
+<script>
+  (function(){
+    const PUBLIC_KEY = '_aTwpbKFSKu6I-XAr';
+    const SERVICE_ID = 'service_82331mi';
+    const TEMPLATE_ID = 'template_w1nyxos';
+
+    function bindForm() {
+      const form = document.getElementById('contactForm');
+      if (!form) return;
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true; btn.textContent = 'Sending...';
+        sendEmailForm(form, btn);
+      });
+    }
+
+    function sendEmailForm(form, btn) {
+      emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form)
+        .then(function(){
+          form.innerHTML = '<div class="alert alert-success">Thank you! Your message has been sent.</div>';
+        }, function(error){
+          btn.disabled = false; btn.textContent = 'Send Message';
+          console.error('EmailJS send failed', error);
+          alert('Failed to send message. Please try again later.');
+        });
+    }
+
+    function setup() {
+      if (!window.emailjs || typeof window.emailjs.sendForm !== 'function') {
+        console.warn('EmailJS not available after load.');
+        return;
+      }
+      try {
+        emailjs.init(PUBLIC_KEY);
+      } catch (err) {
+        console.warn('EmailJS init failed', err);
+      }
+      bindForm();
+    }
+
+    if (window.emailjs && typeof window.emailjs.sendForm === 'function') {
+      setup();
+      return;
+    }
+
+    // Load a stable EmailJS build from jsDelivr and initialize when ready
+    const sdkUrl = 'https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js';
+    const script = document.createElement('script');
+    script.src = sdkUrl;
+    script.onload = setup;
+    script.onerror = function() { console.error('Failed to load EmailJS SDK from', sdkUrl); };
+    document.head.appendChild(script);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+}
+
+.logo {
+  height: 55px;
+}
+
+.top-header {
+  background: #fff;
+  padding: 12px 0;
+}
+
+.search-box {
+  position: relative;
+}
+.search-box input {
+  padding: 8px 35px 8px 15px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+}
+.search-box i {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+}
+
+.main-nav {
+  background: #111;
+}
+.nav-link {
+  border-radius: 30px;
+  padding: 8px 18px !important;
+}
+.nav-link.active, .nav-link:hover {
+  background: #0d6efd;
+}
+
+/* Mega Menu */
+.mega-dropdown {
+  position: static;
+}
+.mega-menu {
+  position: absolute;
+  width: 100%;
+  background: #fff;
+  padding: 25px;
+  display: none;
+}
+.mega-dropdown:hover .mega-menu {
+  display: block;
+}
+.mega-menu a {
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Hero */
+.hero img {
+  height: 520px;
+  object-fit: cover;
+}
+.carousel-caption {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+}
+
+/* About */
+.about-section {
+  padding: 60px 0;
+}
+
+/* Why Us */
+.why-us i {
+  font-size: 40px;
+  color: #0d6efd;
+}
+
+/* Sticky buttons */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  background: #25d366;
+  color: #fff;
+  padding: 14px;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+.enquiry-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 20px;
+  background: #0d6efd;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 30px;
+  border: none;
+}
+
+/* Pages */
+.content-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.contact-form input.form-control, .contact-form textarea.form-control {
+  border-radius: 6px;
+}
+
+.contact-info {
+  line-height: 1.6;
+}
+
+/* Footer */
+.site-footer {
+  background: #111;
+  color: #ddd;
+  margin-top: 40px;
+}
+.site-footer a { color: #ddd; text-decoration: none; }
+.site-footer .logo { height: 48px; }
+.site-footer h6 { color: #fff; }
+.site-footer p { margin-bottom: 0.6rem; }
+
+@media (max-width: 767px) {
+  .hero img { height: 260px; }
+}
