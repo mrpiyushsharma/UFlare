@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="sl1" x1="0" x2="1">
+      <stop offset="0" stop-color="#fffaf6"/>
+      <stop offset="1" stop-color="#fff1e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#sl1)"/>
+  <g transform="translate(20,28)">
+    <g>
+      <rect x="18" y="28" width="320" height="12" rx="6" fill="#7b3b00"/>
+      <rect x="18" y="52" width="260" height="12" rx="6" fill="#b86b2b"/>
+      <rect x="18" y="76" width="220" height="12" rx="6" fill="#dca86d"/>
+    </g>
+    <text x="18" y="18" font-family="Segoe UI, Arial" font-size="18" fill="#5a3400">Sleeving</text>
+    <text x="18" y="160" font-family="Segoe UI, Arial" font-size="12" fill="#5a3400">Braided & expandable protective sleeves</text>
+  </g>
+</svg>

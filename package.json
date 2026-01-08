@@ -1,0 +1,7 @@
+{
+  "name": "uflare-site",
+  "version": "1.0.0",
+  "scripts": {
+    "gen-catalogues": "node scripts/generate-catalogues.js"
+  }
+}

@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="home-page">
 
 <!-- ===== HEADER ===== -->
 <header class="top-header">
@@ -36,17 +36,14 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <ul class="navbar-nav mx-auto">
 
-        <li class="nav-item">
+        <li class="nav-item nav-home">
           <a class="nav-link active" href="#">Home</a>
         </li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="about.html">About Us</a>
-        </li>
 
         <!-- MEGA MENU -->
-        <li class="nav-item dropdown mega-dropdown">
-          <a class="nav-link" href="#">Products</a>
+        <li class="nav-item nav-products dropdown mega-dropdown">
+          <a class="nav-link" href="products.html">Products</a>
 
           <div class="mega-menu">
             <div class="row">
@@ -68,9 +65,9 @@
 
               <div class="col-md-4">
                 <h6>Resources</h6>
-                <a href="catalogue/uflare-catalogue.pdf" target="_blank">
-                  <i class="bi bi-file-earmark-pdf"></i> Download Catalogue
-                </a>
+                <div id="catalogue-list">
+                  <p>Loading catalogues…</p>
+                </div>
               </div>
 
             </div>
@@ -78,34 +75,124 @@
         </li>
 
         
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item nav-about">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item nav-contact"><a class="nav-link" href="contact.html">Contact</a></li>
 
       </ul>
     </div>
   </div>
 </nav>
 
-<!-- ===== HERO SLIDER ===== -->
-<section class="hero">
-  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
-    <div class="carousel-inner">
+<script src="js/mega-menu.js"></script>
 
-      <div class="carousel-item active">
-        <img src="images/hero1.jpg">
-        <div class="carousel-caption">
-          <h1>Innovation Meets Spark</h1>
-          <p>Advanced Electronics & Harness Solutions</p>
+<!-- ===== HERO (fixed video) ===== -->
+<section class="hero fixed-hero">
+  <div class="hero-media">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="videos/anim.mp4?v=20260104" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="hero-caption">
+      <h1>Innovation Meets Spark</h1>
+      <p>Advanced Electronics & Harness Solutions</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATEGORY SLIDER ===== -->
+<section class="category-slider py-5">
+  <div class="container">
+    <h3 class="mb-4">Explore Categories</h3>
+    <div class="slider">
+      <button class="slider-btn prev" aria-label="previous">&lt;</button>
+      <div class="slider-track">
+        <a class="cat-card" href="products.html?category=cable-ties">
+          <img src="images/cat-cable-ties-realistic.svg" alt="Cable ties">
+            <h5>Cable ties</h5>
+            <p>Cable ties have to be able to meet the most varied demands...</p>
+          </a>
+        <a class="cat-card" href="products.html?category=heat-shrink-tubing">
+          <img src="images/cat-heat-shrink-realistic.svg" alt="Heat shrink tubing">
+          <h5>Heat shrink tubing</h5>
+          <p>Find heat shrink tubing meeting your application requirements.</p>
+        </a>
+        <a class="cat-card" href="products.html?category=wire-conduits">
+          <img src="images/cat-conduits-realistic.svg" alt="Wire conduits">
+          <h5>Wire conduits</h5>
+          <p>Protective conduits for abrasion resistance and tensile strength.</p>
+        </a>
+        <a class="cat-card" href="products.html?category=cable-management">
+          <img src="images/cat-cable-management-realistic.svg" alt="Cable management">
+          <h5>Cable management</h5>
+          <p>Desk and industrial cable management solutions.</p>
+        </a>
+        <a class="cat-card" href="products.html?category=sleeving">
+          <img src="images/cat-sleeving-realistic.svg" alt="Sleeving">
+          <h5>Sleeving</h5>
+          <p>Braided sleeving for thermal and mechanical protection.</p>
+        </a>
+        <a class="cat-card" href="products.html?category=connectors">
+          <img src="images/cat-connectors-realistic.svg" alt="Connectors">
+          <h5>Connectors</h5>
+          <p>Reliable connectors for harsh environments.</p>
+        </a>
+      </div>
+      <button class="slider-btn next" aria-label="next">&gt;</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCT GRID ===== -->
+<section class="product-grid py-5">
+  <div class="container">
+    <h3 class="mb-4">Featured Products</h3>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product1.jpg" class="img-fluid mb-3" alt="Product 1">
+          <h5>Twin Terminal (PVC)</h5>
+          <p class="small">Durable twin terminal for electrical harnesses.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product2.jpg" class="img-fluid mb-3" alt="Product 2">
+          <h5>Self Closing Wrap</h5>
+          <p class="small">Reusable wrapping solution for cable bundles.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product3.jpg" class="img-fluid mb-3" alt="Product 3">
+          <h5>Braided Sleeving</h5>
+          <p class="small">Flexible braided sleeving for protection and neat routing.</p>
         </div>
       </div>
 
-      <div class="carousel-item">
-        <img src="images/hero2.jpg">
-        <div class="carousel-caption">
-          <h1>Reliable Cable Protection</h1>
-          <p>Automotive • Railways • Industrial</p>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product4.jpg" class="img-fluid mb-3" alt="Product 4">
+          <h5>Zipper Wrap</h5>
+          <p class="small">Easy-access zipper wrap for complex harnesses.</p>
         </div>
       </div>
-
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product5.jpg" class="img-fluid mb-3" alt="Product 5">
+          <h5>Velcro Wrap</h5>
+          <p class="small">Adjustable velcro wraps for quick cable organization.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <img src="images/product6.jpg" class="img-fluid mb-3" alt="Product 6">
+          <h5>Neoprene Cable Wrap</h5>
+          <p class="small">Thermal and abrasion resistant wraps.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -115,9 +202,37 @@
   <div class="container">
     <h2>About UFlare Electronics LLP</h2>
     <p>
-      UFlare Electronics LLP specializes in advanced wire harness protection,
-      cable management solutions, and electronic accessories for industrial,
-      automotive, telecom, and railway applications.
+      UFlare Electronics LLP is a specialized manufacturer and solutions
+      provider for wire harness protection, cable management, and
+      interconnect accessories. We design and deliver durable, field-proven
+      products — including braided sleeving, heat-shrink solutions, cable
+      wraps, and sealed connector assemblies — for demanding environments.
+    </p>
+
+    <p>
+      Serving automotive, railways, solar, telecom and industrial markets,
+      our products focus on abrasion resistance, thermal protection,
+      vibration tolerance and ease-of-installation. We partner with OEMs
+      and system integrators to provide custom harnessing, kitting and
+      application-specific assemblies to speed installation and improve
+      lifecycle reliability.
+    </p>
+
+    <h5>Capabilities</h5>
+    <ul>
+      <li>Custom wire harness design & manufacturing</li>
+      <li>Material selection for UV, chemical and temperature resistance</li>
+      <li>On-site engineering support and prototyping</li>
+      <li>Full-quality inspection and batch traceability</li>
+    </ul>
+
+    <h5>Industries</h5>
+    <p>Automotive, Railway, Renewable Energy (Solar), Telecommunications, and Industrial Automation.</p>
+
+    <p>
+      For product catalogues, technical data sheets, or to discuss a custom
+      requirement, visit our <a href="catalogue/">Resources</a> or
+      <a href="contact.html">contact our sales team</a>.
     </p>
   </div>
 </section>
@@ -143,14 +258,29 @@
 </section>
 
 <!-- ===== STICKY BUTTONS ===== -->
-<a href="https://wa.me/919266370277" class="whatsapp-btn">
+<a href="https://wa.me/917011113832" class="whatsapp-btn">
   <i class="bi bi-whatsapp"></i>
 </a>
 
-<button class="enquiry-btn">Enquiry</button>
+<a href="contact.html" class="enquiry-btn btn btn-primary">Enquiry</a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
+
+<!-- Catalogue preview modal -->
+<div class="modal fade" id="cataloguePreviewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Catalogue Preview</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" style="padding:0;">
+        <iframe src="" style="width:100%;height:80vh;border:0;" title="Catalogue preview"></iframe>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ===== FOOTER ===== -->
 <footer class="site-footer">
@@ -162,7 +292,7 @@
       </div>
       <div class="col-md-4">
         <h6>Contact</h6>
-        <p>Phone: +91 92663 70277<br>Email: info@uflare.example</p>
+        <p>Phone: +91 7011113832<br>Email: sales@uflare.in</p>
       </div>
       <div class="col-md-4">
         <h6>Quick Links</h6>

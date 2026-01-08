@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7fbff"/>
+      <stop offset="1" stop-color="#e6f0ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d6efd"/>
+      <stop offset="1" stop-color="#0555d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#g1)"/>
+  <g transform="translate(20,24)">
+    <g fill="none" stroke="#0b5ed7" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+      <path d="M40 60 q50 20 110 0 q12 -6 24 0 q18 10 36 -6" stroke-opacity="0.95"/>
+      <path d="M40 90 q40 -14 90 0 q10 8 24 2 q16 -6 34 8" stroke-opacity="0.85"/>
+      <path d="M40 120 q30 -8 80 4 q10 6 20 0 q14 -6 30 6" stroke-opacity="0.75"/>
+    </g>
+    <rect x="250" y="40" width="56" height="36" rx="8" fill="url(#g2)" stroke="#083d9a" stroke-width="2"/>
+    <text x="18" y="18" font-family="Segoe UI, Arial" font-size="18" fill="#0a2540">Cable Ties</text>
+    <g transform="translate(12,150)">
+      <rect x="0" y="0" width="320" height="46" rx="8" fill="#fff" opacity="0.6"/>
+      <text x="12" y="30" font-family="Segoe UI, Arial" font-size="12" fill="#143355">Durable nylon, UV-stable for outdoor use</text>
+    </g>
+  </g>
+</svg>
