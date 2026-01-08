@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "heavy-duty-nylon-cable-tie",
+    "title": "Heavy-duty Nylon Cable Tie",
+    "image": "images/product1.jpg",
+    "description": "High-strength nylon tie engineered for demanding industrial applications. UV-stabilised and available in multiple tensile ratings.",
+    "applications": ["Automotive harness routing", "Industrial panel bundling", "Outdoor installations"],
+    "features": ["UV-stabilised", "Multiple tensile ratings", "High tensile strength"]
+  },
+  {
+    "slug": "releasable-velcro-tie",
+    "title": "Releasable Velcro Tie",
+    "image": "images/product2.jpg",
+    "description": "Reusable hook-and-loop solution for maintenance-friendly bundling — soft on cables and ideal for frequent reworks.",
+    "applications": ["Serviceable harnesses", "Telecom racks", "Office cabling"],
+    "features": ["Reusable", "Soft on cables", "Easy reconfiguration"]
+  },
+  {
+    "slug": "heat-resistant-ties",
+    "title": "Heat-Resistant Ties",
+    "image": "images/product3.jpg",
+    "description": "Engineered from high-temp polymers to maintain mechanical strength under thermal stress.",
+    "applications": ["Engine bays", "Battery packs", "High-temp wiring routes"],
+    "features": ["High temperature tolerance", "Durable under thermal cycling"]
+  },
+  {
+    "slug": "polyolefin-heat-shrink",
+    "title": "Polyolefin Heat-Shrink",
+    "image": "images/product4.jpg",
+    "description": "General-purpose polyolefin tubing offering consistent shrink ratios and excellent electrical insulation.",
+    "applications": ["Wire termination", "Solder joints", "Environmental sealing"],
+    "features": ["Consistent shrink ratios", "Good electrical insulation"]
+  },
+  {
+    "slug": "adhesive-lined-heat-shrink",
+    "title": "Adhesive-Lined Heat-Shrink",
+    "image": "images/product5.jpg",
+    "description": "Heat-shrink tubing with internal adhesive that forms a corrosion-resistant seal upon shrinkage.",
+    "applications": ["Automotive connectors", "Marine cables", "Sensor assemblies"],
+    "features": ["Adhesive seal", "Corrosion resistance"]
+  },
+  {
+    "slug": "rigid-conduit",
+    "title": "Rigid Conduit",
+    "image": "images/product6.jpg",
+    "description": "High-compression conduit designed for permanent installations where mechanical protection is paramount.",
+    "applications": ["Industrial machines", "Panel wiring", "Infrastructure cabling"],
+    "features": ["High compression strength", "Permanent installation"]
+  },
+  {
+    "slug": "flexible-corrugated-conduit",
+    "title": "Flexible Corrugated Conduit",
+    "image": "images/product1.jpg",
+    "description": "A lightweight, flexible conduit that resists abrasion and enables tight routing in dynamic assemblies.",
+    "applications": ["Moving assemblies", "Robotics", "Vehicle harness protection"],
+    "features": ["Flexible", "Abrasion resistant"]
+  },
+  {
+    "slug": "desk-cable-organizer",
+    "title": "Desk Cable Organizer",
+    "image": "images/product2.jpg",
+    "description": "Low-profile organizer that streamlines workstation cable routing and reduces clutter for a professional setup.",
+    "applications": ["Office setups", "AV installations", "Home studios"],
+    "features": ["Low-profile", "Easy installation"]
+  },
+  {
+    "slug": "velcro-cable-wrap",
+    "title": "Velcro Cable Wrap",
+    "image": "images/product3.jpg",
+    "description": "Reusable Velcro wraps designed for fast bundling and frequent reconfiguration without damaging insulation.",
+    "applications": ["Data centers", "Temporary installs", "Cable trays"],
+    "features": ["Reusable", "Non-damaging"]
+  },
+  {
+    "slug": "braided-sleeving",
+    "title": "Braided Sleeving",
+    "image": "images/product4.jpg",
+    "description": "High-quality braided sleeving delivering excellent abrasion resistance while retaining cable flexibility.",
+    "applications": ["Wire harnesses", "Cable assemblies", "Engine compartments"],
+    "features": ["Abrasion resistance", "Flexible"]
+  },
+  {
+    "slug": "high-temperature-sleeve",
+    "title": "High-Temperature Sleeve",
+    "image": "images/product5.jpg",
+    "description": "Sleeving specially formulated to endure elevated temperatures and resist chemical exposure.",
+    "applications": ["Exhaust areas", "Battery systems", "Industrial heating zones"],
+    "features": ["High temperature resistance", "Chemical resistance"]
+  },
+  {
+    "slug": "expandable-sleeve",
+    "title": "Expandable Sleeve",
+    "image": "images/product6.jpg",
+    "description": "Quick-fit expandable sleeve for easy retrofitting around existing harnesses and assemblies.",
+    "applications": ["Maintenance retrofits", "Prototyping", "Repair kits"],
+    "features": ["Expandable", "Retrofit-friendly"]
+  },
+  {
+    "slug": "sealed-automotive-connector",
+    "title": "Sealed Automotive Connector",
+    "image": "images/product1.jpg",
+    "description": "Rugged IP-rated connector with secure locking geometry to preserve signal integrity in wet or dusty environments.",
+    "applications": ["Engine harnesses", "Off-road vehicles", "Marine equipment"],
+    "features": ["IP-rated", "Secure locking"]
+  },
+  {
+    "slug": "multi-pin-modular-connector",
+    "title": "Multi-pin Modular Connector",
+    "image": "images/product2.jpg",
+    "description": "Compact modular connector designed for mixed-signal and power applications, easy to assemble with secure latching.",
+    "applications": ["Control systems", "Sensors", "Communication modules"],
+    "features": ["Mixed-signal ready", "Secure latch"]
+  }
+]

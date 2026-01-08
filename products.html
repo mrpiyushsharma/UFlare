@@ -33,19 +33,50 @@
     <div class="collapse navbar-collapse" id="navMenu">
       <ul class="navbar-nav mx-auto">
 
-        <li class="nav-item">
+        <li class="nav-item nav-home">
           <a class="nav-link" href="index.html">Home</a>
         </li>
 
-        <li class="nav-item">
+
+        <!-- MEGA MENU -->
+        <li class="nav-item nav-products dropdown mega-dropdown">
+          <a class="nav-link active" href="products.html">Products</a>
+
+          <div class="mega-menu">
+            <div class="row">
+
+              <div class="col-md-4">
+                <h6>Wire Harness Solutions</h6>
+                <a href="product-detail.html">Twin Terminal (PVC)</a>
+                <a href="product-detail.html">Self Closing Wrap</a>
+                <a href="product-detail.html">Braided Sleeving</a>
+                <a href="product-detail.html">Zipper Wrap</a>
+              </div>
+
+              <div class="col-md-4">
+                <h6>Cable Management</h6>
+                <a href="product-detail.html">Velcro Wrap</a>
+                <a href="product-detail.html">Neoprene Cable Wrap</a>
+                <a href="product-detail.html">Desk Cable Organizer</a>
+              </div>
+
+              <div class="col-md-4">
+                <h6>Resources</h6>
+                <div id="catalogue-list">
+                  <p>Loading catalogues…</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </li>
+
+        
+        <li class="nav-item nav-about">
           <a class="nav-link" href="about.html">About Us</a>
         </li>
 
-        <li class="nav-item">
-          <a class="nav-link active" href="products.html">Products</a>
-        </li>
-
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item nav-contact"><a class="nav-link" href="contact.html">Contact</a></li>
 
       </ul>
     </div>
@@ -54,31 +85,282 @@
 
 <main class="container content-container" style="padding:40px 0">
   <h1>Products</h1>
+  <!-- Product categories with card layouts -->
+<!-- CABLE TIES SECTION MOVED BELOW -->
 
-  <div class="row">
-    <div class="col-md-6">
-      <h4>Wire Harness Solutions</h4>
-      <ul>
-        <li><a href="product-detail.html">Twin Terminal (PVC)</a></li>
-        <li><a href="product-detail.html">Self Closing Wrap</a></li>
-        <li><a href="product-detail.html">Braided Sleeving</a></li>
-        <li><a href="product-detail.html">Zipper Wrap</a></li>
-      </ul>
+  <section id="heat-shrink-tubing" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Heat shrink tubing</h4>
+      <p class="text-muted">Reliable insulation and strain relief</p>
     </div>
-
-    <div class="col-md-6">
-      <h4>Cable Management</h4>
-      <ul>
-        <li><a href="product-detail.html">Velcro Wrap</a></li>
-        <li><a href="product-detail.html">Neoprene Cable Wrap</a></li>
-        <li><a href="product-detail.html">Desk Cable Organizer</a></li>
-      </ul>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=polyolefin-heat-shrink" aria-label="Polyolefin Heat-Shrink">
+            <img src="images/product4.jpg" class="img-fluid mb-3" alt="Standard heat shrink">
+            <h5>Polyolefin Heat-Shrink</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">General-purpose polyolefin tubing offering consistent shrink ratios and excellent electrical insulation.</p>
+            <p class="small"><strong>Applications:</strong> Wire termination, solder joints, environmental sealing.</p>
+            <a class="card-cta" href="product-detail.html?product=polyolefin-heat-shrink">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=adhesive-lined-heat-shrink" aria-label="Adhesive-Lined Heat-Shrink">
+            <img src="images/product5.jpg" class="img-fluid mb-3" alt="Adhesive-lined heat shrink">
+            <h5>Adhesive-Lined Heat-Shrink</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Heat-shrink tubing with internal adhesive that forms a corrosion-resistant seal upon shrinkage.</p>
+            <p class="small"><strong>Applications:</strong> Automotive connectors, marine cables, sensor assemblies.</p>
+            <a class="card-cta" href="product-detail.html?product=adhesive-lined-heat-shrink">View product details →</a>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-4">
+          <div class="product-card content-container">
+            <a class="product-link" href="#" aria-label="Coming Soon">
+              <img src="images/product-placeholder.jpg" class="img-fluid mb-3" alt="Coming soon">
+              <h5>Coming Soon</h5>
+            </a>
+          </div>
+        </div>
     </div>
-  </div>
+  </section>
 
-  <div class="mt-4">
+  <section id="wire-conduits" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Wire conduits</h4>
+      <p class="text-muted">Mechanical protection and organized routing</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=rigid-conduit" aria-label="Rigid Conduit">
+            <img src="images/product6.jpg" class="img-fluid mb-3" alt="Rigid conduit">
+            <h5>Rigid Conduit</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">High-compression conduit designed for permanent installations where mechanical protection is paramount.</p>
+            <p class="small"><strong>Applications:</strong> Industrial machines, panel wiring, infrastructure cabling.</p>
+            <a class="card-cta" href="product-detail.html?product=rigid-conduit">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=flexible-corrugated-conduit" aria-label="Flexible Corrugated Conduit">
+            <img src="images/product1.jpg" class="img-fluid mb-3" alt="Flexible conduit">
+            <h5>Flexible Corrugated Conduit</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">A lightweight, flexible conduit that resists abrasion and enables tight routing in dynamic assemblies.</p>
+            <p class="small"><strong>Applications:</strong> Moving assemblies, robotics, vehicle harness protection.</p>
+            <a class="card-cta" href="product-detail.html?product=flexible-corrugated-conduit">View product details →</a>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-4">
+          <div class="product-card content-container">
+            <a class="product-link" href="#" aria-label="Coming Soon">
+              <img src="images/product-placeholder.jpg" class="img-fluid mb-3" alt="Coming soon">
+              <h5>Coming Soon</h5>
+            </a>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="cable-management" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Cable management</h4>
+      <p class="text-muted">Neat routing and access solutions</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=desk-cable-organizer" aria-label="Desk Cable Organizer">
+            <img src="images/product2.jpg" class="img-fluid mb-3" alt="Desk cable organizer">
+            <h5>Desk Cable Organizer</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Low-profile organizer that streamlines workstation cable routing and reduces clutter for a professional setup.</p>
+            <p class="small"><strong>Applications:</strong> Office setups, AV installations, home studios.</p>
+            <a class="card-cta" href="product-detail.html?product=desk-cable-organizer">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=velcro-cable-wrap" aria-label="Velcro Cable Wrap">
+            <img src="images/product3.jpg" class="img-fluid mb-3" alt="Velcro wrap">
+            <h5>Velcro Cable Wrap</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Reusable Velcro wraps designed for fast bundling and frequent reconfiguration without damaging insulation.</p>
+            <p class="small"><strong>Applications:</strong> Data centers, temporary installs, cable trays.</p>
+            <a class="card-cta" href="product-detail.html?product=velcro-cable-wrap">View product details →</a>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-4">
+          <div class="product-card content-container">
+            <a class="product-link" href="#" aria-label="Coming Soon">
+              <img src="images/product-placeholder.jpg" class="img-fluid mb-3" alt="Coming soon">
+              <h5>Coming Soon</h5>
+            </a>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="sleeving" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Sleeving</h4>
+      <p class="text-muted">Thermal and mechanical protection for bundles</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=braided-sleeving" aria-label="Braided Sleeving">
+            <img src="images/product4.jpg" class="img-fluid mb-3" alt="Braided sleeving">
+            <h5>Braided Sleeving</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">High-quality braided sleeving delivering excellent abrasion resistance while retaining cable flexibility.</p>
+            <p class="small"><strong>Applications:</strong> Wire harnesses, cable assemblies, engine compartments.</p>
+            <a class="card-cta" href="product-detail.html?product=braided-sleeving">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=high-temperature-sleeve" aria-label="High-Temperature Sleeve">
+            <img src="images/product5.jpg" class="img-fluid mb-3" alt="High-temp sleeve">
+            <h5>High-Temperature Sleeve</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Sleeving specially formulated to endure elevated temperatures and resist chemical exposure.</p>
+            <p class="small"><strong>Applications:</strong> Exhaust areas, battery systems, industrial heating zones.</p>
+            <a class="card-cta" href="product-detail.html?product=high-temperature-sleeve">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=expandable-sleeve" aria-label="Expandable Sleeve details">
+            <img src="images/product6.jpg" class="img-fluid mb-3" alt="Expandable sleeve">
+            <h5>Expandable Sleeve</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Quick-fit expandable sleeve for easy retrofitting around existing harnesses and assemblies.</p>
+            <p class="small"><strong>Applications:</strong> Maintenance retrofits, prototyping, repair kits.</p>
+            <div class="card-footer small">View product details →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="connectors" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Connectors</h4>
+      <p class="text-muted">Sealed and durable interconnects</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=sealed-automotive-connector" aria-label="Sealed Automotive Connector details">
+            <img src="images/product1.jpg" class="img-fluid mb-3" alt="Sealed connector">
+            <h5>Sealed Automotive Connector</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Rugged IP-rated connector with secure locking geometry to preserve signal integrity in wet or dusty environments.</p>
+            <p class="small"><strong>Applications:</strong> Engine harnesses, off-road vehicles, marine equipment.</p>
+            <div class="card-footer small">View product details →</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=multi-pin-modular-connector" aria-label="Multi-pin Modular Connector details">
+            <img src="images/product2.jpg" class="img-fluid mb-3" alt="Multi-pin connector">
+            <h5>Multi-pin Modular Connector</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Compact modular connector designed for mixed-signal and power applications, easy to assemble with secure latching.</p>
+            <p class="small"><strong>Applications:</strong> Control systems, sensors, communication modules.</p>
+            <div class="card-footer small">View product details →</div>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-4">
+          <div class="product-card content-container">
+            <a class="product-link" href="#" aria-label="Coming Soon">
+              <img src="images/product-placeholder.jpg" class="img-fluid mb-3" alt="Coming soon">
+              <h5>Coming Soon</h5>
+            </a>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="cable-ties" class="product-category py-4">
+    <div class="category-header d-flex justify-content-between align-items-center">
+      <h4>Cable ties</h4>
+      <p class="text-muted">Versatile bundling and securing solutions</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=heavy-duty-nylon-cable-tie" aria-label="Heavy-duty Nylon Cable Tie">
+            <img src="images/product1.jpg" class="img-fluid mb-3" alt="Heavy-duty cable tie">
+            <h5>Heavy-duty Nylon Cable Tie</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">High-strength nylon tie engineered for demanding industrial applications. UV-stabilised and available in multiple tensile ratings.</p>
+            <p class="small"><strong>Applications:</strong> Automotive harness routing, industrial panel bundling, outdoor installations.</p>
+            <a class="card-cta" href="product-detail.html?product=heavy-duty-nylon-cable-tie">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=releasable-velcro-tie" aria-label="Releasable Velcro Tie">
+            <img src="images/product2.jpg" class="img-fluid mb-3" alt="Releasable cable tie">
+            <h5>Releasable Velcro Tie</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Reusable hook-and-loop solution for maintenance-friendly bundling — soft on cables and ideal for frequent reworks.</p>
+            <p class="small"><strong>Applications:</strong> Serviceable harnesses, telecom racks, office cabling.</p>
+            <a class="card-cta" href="product-detail.html?product=releasable-velcro-tie">View product details →</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="product-card content-container">
+          <a class="product-link" href="product-detail.html?product=heat-resistant-ties" aria-label="Heat-Resistant Ties">
+            <img src="images/product3.jpg" class="img-fluid mb-3" alt="Heat resistant tie">
+            <h5>Heat-Resistant Ties</h5>
+          </a>
+          <div class="card-details">
+            <p class="small">Engineered from high-temp polymers to maintain mechanical strength under thermal stress.</p>
+            <p class="small"><strong>Applications:</strong> Engine bays, battery packs, high-temp wiring routes.</p>
+            <a class="card-cta" href="product-detail.html?product=heat-resistant-ties">View product details →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="resources" class="mt-4">
     <h5>Resources</h5>
-    <a href="catalogue/uflare-catalogue.pdf" target="_blank"><i class="bi bi-file-earmark-pdf"></i> Download Catalogue</a>
+    <div id="catalogue-list">
+      <p>Loading catalogues…</p>
+    </div>
   </div>
 </main>
 
@@ -92,7 +374,7 @@
       </div>
       <div class="col-md-4">
         <h6>Contact</h6>
-        <p>Phone: +91 92663 70277<br>Email: sales@uflare.in</p>
+        <p>Phone: +91 7011113832<br>Email: sales@uflare.in</p>
       </div>
       <div class="col-md-4">
         <h6>Quick Links</h6>
@@ -105,5 +387,22 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/mega-menu.js"></script>
+
+<!-- Catalogue preview modal -->
+<div class="modal fade" id="cataloguePreviewModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Catalogue Preview</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" style="padding:0;">
+        <iframe src="" style="width:100%;height:80vh;border:0;" title="Catalogue preview"></iframe>
+      </div>
+    </div>
+  </div>
+</div>
 </body>
 </html>

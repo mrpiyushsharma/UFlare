@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="cx1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f3f8ff"/>
+      <stop offset="1" stop-color="#e6f0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#cx1)"/>
+  <g transform="translate(20,24)">
+    <g>
+      <rect x="18" y="28" width="48" height="48" rx="8" fill="#0d6efd"/>
+      <rect x="86" y="28" width="48" height="48" rx="8" fill="#1f8a67"/>
+      <rect x="154" y="28" width="48" height="48" rx="8" fill="#3f8f78"/>
+      <rect x="224" y="34" width="86" height="36" rx="6" fill="#fff" stroke="#cfe5ff"/>
+    </g>
+    <text x="18" y="18" font-family="Segoe UI, Arial" font-size="18" fill="#0b3854">Connectors</text>
+    <text x="18" y="160" font-family="Segoe UI, Arial" font-size="12" fill="#0b3854">Sealed and modular interconnects</text>
+  </g>
+</svg>

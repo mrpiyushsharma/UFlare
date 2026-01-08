@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="cm1" x1="0" x2="1">
+      <stop offset="0" stop-color="#f3fff8"/>
+      <stop offset="1" stop-color="#e6f7ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="url(#cm1)"/>
+  <g transform="translate(20,24)">
+    <g transform="translate(8,12)">
+      <rect x="6" y="8" width="140" height="18" rx="8" fill="#1f8a67"/>
+      <rect x="6" y="36" width="200" height="16" rx="8" fill="#2fa07e"/>
+      <rect x="6" y="64" width="100" height="12" rx="6" fill="#3f8f78"/>
+      <g transform="translate(220,12)">
+        <rect x="0" y="0" width="74" height="48" rx="8" fill="#fff" stroke="#cdeae0"/>
+        <path d="M8 18h58" stroke="#8ecdbd" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+    <text x="18" y="18" font-family="Segoe UI, Arial" font-size="18" fill="#0b3b2f">Cable Management</text>
+    <text x="18" y="160" font-family="Segoe UI, Arial" font-size="12" fill="#235847">Desk, rack and industrial organisers</text>
+  </g>
+</svg>

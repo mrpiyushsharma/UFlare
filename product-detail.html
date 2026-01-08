@@ -7,34 +7,174 @@
 </head>
 
 <body>
+<!-- ===== HEADER ===== -->
+<header class="top-header">
+  <div class="container d-flex justify-content-between align-items-center">
+    <img src="images/logo.png" class="logo" alt="UFlare Electronics LLP">
+
+    <div class="search-box">
+      <input type="text" placeholder="Search products...">
+      <i class="bi bi-search"></i>
+    </div>
+  </div>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top main-nav">
+  <div class="container">
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+
+        <li class="nav-item nav-home">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <!-- MEGA MENU -->
+        <li class="nav-item nav-products dropdown mega-dropdown">
+          <a class="nav-link active" href="products.html">Products</a>
+
+          <div class="mega-menu">
+            <div class="row">
+
+              <div class="col-md-4">
+                <h6>Wire Harness Solutions</h6>
+                <a href="product-detail.html">Twin Terminal (PVC)</a>
+                <a href="product-detail.html">Self Closing Wrap</a>
+                <a href="product-detail.html">Braided Sleeving</a>
+                <a href="product-detail.html">Zipper Wrap</a>
+              </div>
+
+              <div class="col-md-4">
+                <h6>Cable Management</h6>
+                <a href="product-detail.html">Velcro Wrap</a>
+                <a href="product-detail.html">Neoprene Cable Wrap</a>
+                <a href="product-detail.html">Desk Cable Organizer</a>
+              </div>
+
+              <div class="col-md-4">
+                <h6>Resources</h6>
+                <div id="catalogue-list">
+                  <p>Loading catalogues…</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </li>
+
+        <li class="nav-item nav-about">
+          <a class="nav-link" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item nav-contact"><a class="nav-link" href="contact.html">Contact</a></li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
 
 <section class="product-detail">
   <div class="container">
     <div class="row">
-
       <div class="col-md-5">
-        <img src="images/product.jpg" class="img-fluid">
+        <div id="pd-image-gallery">
+          <img id="pd-image" src="images/product.jpg" class="img-fluid mb-2" alt="Product image" onerror="this.onerror=null;this.src='images/product-placeholder.jpg';">
+        </div>
       </div>
 
       <div class="col-md-7">
-        <h2>Twin Terminal (PVC)</h2>
-        <p>
-          High quality PVC twin terminal used for wire harness insulation and protection.
-          Durable, flexible and easy to install.
-        </p>
+        <h2 id="pd-title">Product</h2>
+        <p id="pd-desc">Loading product information…</p>
 
-        <ul>
-          <li>Material: PVC</li>
-          <li>Temperature Resistance</li>
-          <li>Industrial Grade</li>
-        </ul>
+        <h6>Applications</h6>
+        <ul id="pd-apps"></ul>
 
-        <button class="btn btn-primary">Send Enquiry</button>
+        <h6>Features</h6>
+        <ul id="pd-features"></ul>
+
+        <a href="contact.html" id="pd-enquire" class="btn btn-primary">Send Enquiry</a>
       </div>
 
     </div>
   </div>
 </section>
+
+<script>
+  (function(){
+    const params = new URLSearchParams(window.location.search);
+    const slug = params.get('product');
+    const titleEl = document.getElementById('pd-title');
+    const imgEl = document.getElementById('pd-image');
+    const galleryEl = document.getElementById('pd-image-gallery');
+    const descEl = document.getElementById('pd-desc');
+    const appsEl = document.getElementById('pd-apps');
+    const featsEl = document.getElementById('pd-features');
+    const enquireBtn = document.getElementById('pd-enquire');
+
+    function showNotFound() {
+      titleEl.textContent = 'Product not found';
+      descEl.textContent = 'We could not find the requested product. Please return to the products page.';
+      appsEl.innerHTML = '';
+      featsEl.innerHTML = '';
+      enquireBtn.style.display = 'none';
+    }
+
+    if (!slug) {
+      showNotFound();
+      return;
+    }
+
+    fetch('data/products.json')
+      .then(r => r.ok ? r.json() : Promise.reject('no data'))
+      .then(list => {
+        const p = list.find(it => it.slug === slug);
+        if (!p) {
+          showNotFound();
+          return;
+        }
+
+        titleEl.textContent = p.title;
+        // If Adhesive-Lined Heat-Shrink, show both images
+        if (p.slug === 'adhesive-lined-heat-shrink') {
+          galleryEl.innerHTML = `
+            <img src="images/adhesive-heatshrink-1.jpg" class="img-fluid mb-2" alt="Adhesive-Lined Heat-Shrink sample 1" onerror="this.onerror=null;this.src='images/product-placeholder.jpg';">
+            <img src="images/adhesive-heatshrink-2.jpg" class="img-fluid mb-2" alt="Adhesive-Lined Heat-Shrink kit" onerror="this.onerror=null;this.src='images/product-placeholder.jpg';">
+          `;
+        } else {
+          imgEl.src = p.image || imgEl.src;
+          imgEl.alt = p.title;
+          imgEl.onerror = function(){ this.src = 'images/product-placeholder.jpg'; };
+          galleryEl.innerHTML = '';
+          galleryEl.appendChild(imgEl);
+        }
+        descEl.textContent = p.description || '';
+
+        appsEl.innerHTML = '';
+        (p.applications || []).forEach(a => {
+          const li = document.createElement('li'); li.textContent = a; appsEl.appendChild(li);
+        });
+
+        featsEl.innerHTML = '';
+        (p.features || []).forEach(f => {
+          const li = document.createElement('li'); li.textContent = f; featsEl.appendChild(li);
+        });
+
+        enquireBtn.addEventListener('click', () => {
+          const subject = encodeURIComponent('Enquiry: ' + p.title);
+          const body = encodeURIComponent('Hello,%0D%0A%0D%0AI would like more information about "' + p.title + '".%0D%0A%0D%0APlease send details about pricing, lead times, and available sizes.%0D%0A%0D%0AThanks.');
+          window.location.href = 'mailto:sales@uflare.in?subject=' + subject + '&body=' + body;
+        });
+      })
+      .catch(() => showNotFound());
+  })();
+</script>
+
+<script src="js/mega-menu.js"></script>
 
 </body>
 </html>
