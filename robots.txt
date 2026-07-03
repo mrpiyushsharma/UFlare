@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /catalogue/
+Disallow: /scripts/
+Disallow: /data/
+
+# Slow down aggressive crawlers
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
+
+Sitemap: https://uflare.in/sitemap.xml

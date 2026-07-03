@@ -1,0 +1,179 @@
+[
+  {
+    "slug": "metal-detectable-cable-ties",
+    "title": "Metal Detectable Cable Ties",
+    "image": "images/cable ties.jpeg",
+    "category": "Cable Ties",
+    "description": "Metal detectable cable ties designed for food processing, pharmaceutical, and metal detection environments.",
+    "applications": ["Food processing", "Pharmaceutical facilities", "Metal detector zones"],
+    "features": ["Metal detectable", "FDA approved", "Food-safe"]
+  },
+  {
+    "slug": "printers-cable-markers",
+    "title": "Printers & Cable Markers",
+    "image": "images/Printers & Cable Markers.png",
+    "category": "Cable Management",
+    "description": "Portable cable marking printers and cable markers for labeling and identifying cables in organized systems.",
+    "applications": ["Automotive harness routing", "Industrial panel bundling", "Outdoor installations"],
+    "features": ["UV-stabilised", "Multiple tensile ratings", "High tensile strength"]
+  },
+  {
+    "slug": "releasable-velcro-tie",
+    "title": "Releasable Velcro Tie",
+    "image": "images/Releasable Velcro Tie.png",
+    "category": "Cable Ties",
+    "description": "Reusable hook-and-loop solution for maintenance-friendly bundling — soft on cables and ideal for frequent reworks.",
+    "applications": ["Serviceable harnesses", "Telecom racks", "Office cabling"],
+    "features": ["Reusable", "Soft on cables", "Easy reconfiguration"]
+  },
+  {
+    "slug": "heat-resistant-ties",
+    "title": "Heat-Resistant Ties",
+    "image": "images/Heat-Resistant Ties.png",
+    "category": "Cable Ties",
+    "description": "Engineered from high-temp polymers to maintain mechanical strength under thermal stress.",
+    "applications": ["Engine bays", "Battery packs", "High-temp wiring routes"],
+    "features": ["High temperature tolerance", "Durable under thermal cycling"]
+  },
+  {
+    "slug": "polyolefin-heat-shrink",
+    "title": "Polyolefin Heat-Shrink",
+    "image": "images/Polyolefin Heat-Shrink.jpeg",
+    "category": "Heat Shrink Tubing",
+    "description": "General-purpose polyolefin tubing offering consistent shrink ratios and excellent electrical insulation.",
+    "applications": ["Wire termination", "Solder joints", "Environmental sealing"],
+    "features": ["Consistent shrink ratios", "Good electrical insulation"]
+  },
+  {
+    "slug": "adhesive-lined-heat-shrink",
+    "title": "Adhesive-Lined Heat-Shrink",
+    "image": "images/Adhesive-Lined Heat-Shrink.png",
+    "category": "Heat Shrink Tubing",
+    "description": "Heat-shrink tubing with internal adhesive that forms a corrosion-resistant seal upon shrinkage.",
+    "applications": ["Automotive connectors", "Marine cables", "Sensor assemblies"],
+    "features": ["Adhesive seal", "Corrosion resistance"]
+  },
+  {
+    "slug": "wire-harness-solution",
+    "title": "Wire Harness Solution",
+    "image": "images/Wire Harness Solution.jpeg",
+    "category": "Wire Conduits",
+    "description": "High-compression conduit designed for permanent installations where mechanical protection is paramount.",
+    "applications": ["Industrial machines", "Panel wiring", "Infrastructure cabling"],
+    "features": ["High compression strength", "Permanent installation"]
+  },
+  {
+    "slug": "flexible-corrugated-conduit",
+    "title": "Flexible Corrugated Conduit",
+    "image": "images/Flexible Corrugated Conduit.png",
+    "category": "Wire Conduits",
+    "description": "A lightweight, flexible conduit that resists abrasion and enables tight routing in dynamic assemblies.",
+    "applications": ["Moving assemblies", "Robotics", "Vehicle harness protection"],
+    "features": ["Flexible", "Abrasion resistant"]
+  },
+  {
+    "slug": "uf-z-1212",
+    "title": "UF Z-1212",
+    "image": "images/Heat Shrinkable Moulded Shapes(Boots).jpeg",
+    "category": "Heat Shrinkable Moulded Shapes(Boots)",
+    "description": "The UF Z-1212 is a high-performance heat shrinkable moulded shape boot designed for superior protection and sealing of cable terminations. It offers excellent environmental protection against moisture, dust, and corrosion, ensuring long-term reliability in harsh conditions.",
+    "applications": ["Cable protection", "connector sealing", "termination protection", "environmental sealing", "moisture ingress prevention"],
+    "features": ["High-performance sealing", "Corrosion resistance", "Moisture protection", "Durable material"]
+  },
+  {
+    "slug": "uf-z-3212",
+    "title": "UF Z-3212",
+    "image": "images/Heat Shrinkable Moulded Shapes(Boots).jpeg",
+    "category": "Heat Shrinkable Moulded Shapes(Boots)",
+    "description": "The UF Z-3212 heat shrinkable boot provides robust protection for cable terminations and connectors. Its advanced design ensures a tight, secure seal, making it ideal for applications requiring enhanced mechanical protection and strain relief. Easy to install and highly versatile.",
+    "applications": ["Cable protection", "connector sealing", "termination protection", "mechanical protection", "strain relief", "electrical insulation"],
+    "features": ["Robust mechanical protection", "Secure sealing", "Easy installation", "Versatile applications", "Excellent insulation properties"]
+  },
+  {
+    "slug": "uf-z-4212",
+    "title": "UF Z-4212",
+    "image": "images/Heat Shrinkable Moulded Shapes(Boots).jpeg",
+    "category": "Heat Shrinkable Moulded Shapes(Boots)",
+    "description": "Designed for demanding industrial environments, the UF Z-4212 heat shrinkable moulded boot offers exceptional resistance to chemicals and extreme temperatures. It provides reliable protection for critical cable connections, preventing damage from abrasive forces and harsh environmental factors.",
+    "applications": ["Cable protection", "connector sealing", "termination protection", "chemical resistance", "high temperature applications", "abrasion protection"],
+    "features": ["Chemical resistance", "High temperature tolerance", "Abrasion protection", "Reliable performance in harsh environments", "Durable construction"]
+  },
+  {
+    "slug": "uf-z-5212",
+    "title": "UF Z-5212",
+    "image": "images/Heat Shrinkable Moulded Shapes(Boots).jpeg",
+    "category": "Heat Shrinkable Moulded Shapes(Boots)",
+    "description": "The UF Z-5212 is a specialized heat shrinkable boot engineered for marine and underground applications. Its unique material composition provides superior water resistance and durability against soil acids and UV radiation, ensuring maximum protection for submerged or buried cable terminations.",
+    "applications": ["Cable protection", "connector sealing", "termination protection", "water resistance", "underground installations", "marine applications", "UV protection"],
+    "features": ["Superior water resistance", "UV resistant", "Resistant to soil acids", "Durable for harsh environments", "Excellent sealing properties"]
+  },
+  {
+    "slug": "braided-sleeving",
+    "title": "Braided Sleeving",
+    "image": "images/Braided Sleeving.jpeg",
+    "category": "Braided Sleeving",
+    "description": "High-quality braided sleeving delivering excellent abrasion resistance while retaining cable flexibility.",
+    "applications": ["Wire harnesses", "Cable assemblies", "Engine compartments"],
+    "features": ["Abrasion resistance", "Flexible"]
+  },
+  {
+    "slug": "silicone-coated-fiberglass-fire-sleeve",
+    "title": "Silicone-Coated Fiberglass Fire Sleeve",
+    "image": "images/Silicone-Coated Fiberglass Fire Sleeve.jpg",
+    "category": "Braided Sleeving",
+    "description": "Sleeving specially formulated to endure elevated temperatures and resist chemical exposure.",
+    "applications": ["Exhaust areas", "Battery systems", "Industrial heating zones"],
+    "features": ["High temperature resistance", "Chemical resistance"]
+  },
+  {
+    "slug": "expandable-sleeve",
+    "title": "Expandable Sleeve",
+    "image": "images/Expandable Sleeve.jpg",
+    "category": "Braided Sleeving",
+    "description": "Quick-fit expandable sleeve for easy retrofitting around existing harnesses and assemblies.",
+    "applications": ["Maintenance retrofits", "Prototyping", "Repair kits"],
+    "features": ["Expandable", "Retrofit-friendly"]
+  },
+  {
+    "slug": "cable-cleat-organizer",
+    "title": "Cable Cleat Organizer",
+    "image": "images/Cable Cleat Organizer.jpeg",
+    "category": "Cable Management",
+    "description": "Cable cleat organizers for securing and organizing multiple cables in cable trays, ducts, and management systems.",
+    "applications": ["Engine harnesses", "Off-road vehicles", "Marine equipment"],
+    "features": ["IP-rated", "Secure locking"]
+  },
+  {
+    "slug": "multi-pin-modular-connector",
+    "title": "Multi-pin Modular Connector",
+    "image": "images/Multi-pin Modular Connector.jpg",
+    "category": "Connectors",
+    "description": "Compact modular connector designed for mixed-signal and power applications, easy to assemble with secure latching.",
+    "applications": ["Control systems", "Sensors", "Communication modules"],
+    "features": ["Mixed-signal ready", "Secure latch"]
+  },
+  {
+    "slug": "seek-thermal-firepro-300",
+    "title": "Seek Thermal FirePRO 300",
+    "images": [
+      "images/Seek-Thermal-FirePRO-300.png",
+      "images/Seek-Thermal-FirePRO-300-Side View.png"
+    ],
+    "category": "Thermal Imager",
+    "description": "Professional-grade thermal imaging camera with 320x240 resolution for advanced diagnostics in building inspection, electrical system analysis, and HVAC troubleshooting. We are an authorized Seek Thermal dealer.",
+    "applications": ["Building inspections", "Electrical diagnostics", "HVAC analysis", "Predictive maintenance"],
+    "features": ["320x240 thermal resolution", "Professional-grade imaging", "Authorized Seek Thermal dealer"]
+  },
+  {
+    "slug": "seek-thermal-firepro-200",
+    "title": "Seek Thermal FirePRO 200",
+    "images": [
+      "images/Seek-Thermal-FirePRO-200.png",
+      "images/Seek-Thermal-FirePRO-200-Side View.png"  
+    ],
+    "category": "Thermal Imager",
+    "description": "Versatile thermal imaging camera with 200x150 resolution perfect for quick thermal surveys and field diagnostics in various industrial and commercial settings. We are an authorized Seek Thermal dealer.",
+    "applications": ["Quick thermal surveys", "Field diagnostics", "Facility assessment", "Training"],
+    "features": ["200x150 thermal resolution", "Compact design", "Authorized Seek Thermal dealer"]
+  }
+]

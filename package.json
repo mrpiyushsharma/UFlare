@@ -1,0 +1,18 @@
+{
+  "name": "uflare-site",
+  "version": "1.0.0",
+  "description": "UFlare Electronics LLP - Wire Harness Protection & Cable Management Solutions",
+  "scripts": {
+    "gen-catalogues": "node scripts/generate-catalogues.js",
+    "dev": "http-server -p 3000",
+    "build": "node scripts/optimize.js"
+  },
+  "devDependencies": {
+    "csso-cli": "^3.0.0",
+    "terser": "^5.16.0",
+    "html-minifier": "^4.0.0"
+  },
+  "keywords": ["electronics", "wire harness", "cable management", "protection"],
+  "author": "UFlare Electronics LLP",
+  "license": "proprietary"
+}
